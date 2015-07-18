@@ -1,15 +1,19 @@
 # 1. Roles
 
-**Administrator** [done]
-Administrator is a superuser with full rights of managing the platform
+**Administrator** 
 
-**User** [done]
-Regular user of the platform
+[DONE] Administrator is a superuser with full rights of managing the platform
+
+**User**
+
+[DONE] Regular user of the platform
 
 **Research supervisor**
+
 User of the platform who has initiated a research (research supervisor role of a user applies to a particular research only)
 
 **Researcher**
+
 User of a platform who participates in research (researcher role of a user applies to a particular research only)
 
 # 2. User Stories
@@ -18,71 +22,105 @@ User of a platform who participates in research (researcher role of a user appli
 
 ### Story
 As a User I need to register so that I can use the platform
+
 Applicable roles: _User_
 
 ### Acceptance criteria
-[done] The system requires email to register
-[done] The system requires name of the user
+
+[DONE] The system requires email to register
+
+[DONE] The system requires name of the user
+
 The system allows user to add description. The description should support HTML tags.
+
 The system sends confirmation email for registration
-[done] After the registration the User can use all functionality of the platform
+
+[DONE] After the registration the User can use all functionality of the platform
 
 ## 2.2. Log in Log out
-[done] Obvious thing
+
+[DONE] Obvious thing
 
 
 ## 2.3. Edit About page
 
 ### Story
+
 As an Administrator I need to edit About page so that I can keep the community informed about vision, goals and rules of the research group
+
 Applicable roles: _Administrator_
 
 ### Acceptance criteria
+
 The system supports HTML tags in the About page
 
 
 ## 2.4. Add news
 
 ### Story
+
 As an Administrator I need to add news so that I can keep the community informed about updates of the research group
+
 Applicable roles: _Administrator_
 
 ### Acceptance criteria
+
 The system requires title and body for the news
+
 The system supports HTML tags in the news body
+
 The system shows news on the News page in chronological order
 
 
 ## 2.5. Create research
 
 ### Story
+
 As a User I need to create Research so that I can start getting the team together and working on the research idea
+
 Applicable roles: _User_
 
 ### Acceptance criteria
-[partially done] The system requires Research name, research area and tags to be provided
-[done] The system requires short description of the Research
-[done] The system requires detailed Research description
+
+[PARTIALLY DONE] The system requires Research name, research area and tags to be provided
+
+[DONE] The system requires short description of the Research
+
+[DONE] The system requires detailed Research description
+
 The system allows HTML links in Research descriptions (both)
+
 After the Research is created the system adds it to the lst of researches in the selected research area
+
 The user who has created the Research takes role of Research supervisor for this research
+
 The system creates an empty forum for Research
+
 Research forum should support HTML tags and LaTeX notation
+
 Only Research supervisor and Researches of this research can see the research forum
+
 Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
 
 
 ## 2.6. Invite researches
 
 ### Story
+
 As a Research supervisor I need to invite researchers to join my research so that I can create my research team
+
 Applicable roles: _Research supervisor_
 
 ### Acceptance criteria
+
 The system requires email of the researcher to be invited
+
 The system requires name of the researches to be invited
+
 The system allows selecting research from active researches of the Research supervisor
+
 The system allows Research supervisor to add custom text to research invitation
+
 The system forms email as following:
 ```
   Sender: Szkocka research group
@@ -104,44 +142,66 @@ Szkocka research group
 ## 2.7. Change research status
 
 ### Story
+
 As a Research supervisor I need to change the research status so that I can manage completed and on-hold researches
+
 Applicable roles: _Research supervisor_
 
 ### Acceptance criteria
+
 The system allows Research supervisor to change status of any of her researches to one of the following: Active, Closed, On-hold.
+
 Researchers and Research supervisor should be able to participate in forums of researches of any status (either Active, or Closed or On-hold).
 
 
 ## 2.8. Manage research
 
 ### Story
+
 As a Research supervisor I need to manage the research so that I can keep it up to date
+
 Applicable roles: _Research supervisor_
 
 ### Acceptance criteria
+
 The system allows Research supervisor to change name, short and long description of the Research
+
 The system allows Research supervisor to delete (“kick”) Researchers from the Research
 
 
 ## 2.9. Browse researches
 
 ### Story
+
 As a site visitor I need to browse researched to decide if I want to join the community
+
 Applicable roles: _All_
+
 ### Acceptance criteria
+
 The system groups researches by research areas
+
 The system shows by default active researches only. The guest can switch showing all researches
+
 The system supports search of researches by keywords
+
 The system shows tagcloud of all researches
+
 The system shows researches as a list of names and short descriptions
 
 
 ## 2.10. Join the Research
 
 ### Story
+
 As a User I need to join researches so that I can participate in research activities
+
 Applicable roles: _Users_
+
 ### Acceptance criteria
+
 The system allows a User to join any Research
+
 The system sends Join research request to Research supervisor
+
 After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
