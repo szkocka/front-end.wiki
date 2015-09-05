@@ -82,7 +82,7 @@ Applicable roles: _User_
 
 ### Acceptance criteria
 
-[PARTIALLY DONE] The system requires Research name, research area and tags to be provided
+[DONE] The system requires Research name, research area and tags to be provided
 
 [DONE] The system requires short description of the Research
 
@@ -90,17 +90,17 @@ Applicable roles: _User_
 
 The system allows HTML links in Research descriptions (both)
 
-After the Research is created the system adds it to the lst of researches in the selected research area
+[DONE] After the Research is created the system adds it to the lst of researches in the selected research area
 
-The user who has created the Research takes role of Research supervisor for this research
+[DONE] The user who has created the Research takes role of Research supervisor for this research
 
-The system creates an empty forum for Research
+[DONE] The system creates an empty forum for Research
 
 Research forum should support HTML tags and LaTeX notation
 
-Only Research supervisor and Researches of this research can see the research forum
+[DONE] Only Research supervisor and Researches of this research can see the research forum
 
-Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
+[DONE] Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
 
 
 ## 2.6. Invite researches
@@ -113,7 +113,7 @@ Applicable roles: _Research supervisor_
 
 ### Acceptance criteria
 
-The system requires email of the researcher to be invited
+[DONE] The system requires email of the researcher to be invited
 
 The system requires name of the researches to be invited
 
@@ -187,7 +187,7 @@ The system supports search of researches by keywords
 
 The system shows tagcloud of all researches
 
-The system shows researches as a list of names and short descriptions
+[DONE] The system shows researches as a list of names and short descriptions
 
 
 ## 2.10. Join the Research
