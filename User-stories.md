@@ -23,7 +23,8 @@ User of a platform who participates in research (researcher role of a user appli
 #### Story
 As a User I need to register so that I can use the platform
 
-Applicable roles: _User_
+#### Applicable roles: 
+_User_
 
 #### Acceptance criteria
 
@@ -33,91 +34,74 @@ Applicable roles: _User_
 4. The system sends confirmation email for registration
 5. [DONE] After the registration the User can use all functionality of the platform
 
-## 2.2. Log in Log out
-
+### 2.2. Log in Log out
 [DONE] Obvious thing
 
+### 2.3. Edit About page
 
-## 2.3. Edit About page
-
-### Story
+#### Story
 
 As an Administrator I need to edit About page so that I can keep the community informed about vision, goals and rules of the research group
 
-Applicable roles: _Administrator_
+#### Applicable roles: 
+_Administrator_
 
-### Acceptance criteria
+#### Acceptance criteria
+1. The system supports HTML tags in the About page
 
-The system supports HTML tags in the About page
+### 2.4. Add news
 
-
-## 2.4. Add news
-
-### Story
+#### Story
 
 As an Administrator I need to add news so that I can keep the community informed about updates of the research group
 
-Applicable roles: _Administrator_
+#### Applicable roles: 
+_Administrator_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-The system requires title and body for the news
+1. The system requires title and body for the news
+2. The system supports HTML tags in the news body
+3. The system shows news on the News page in chronological order
 
-The system supports HTML tags in the news body
+### 2.5. Create research
 
-The system shows news on the News page in chronological order
-
-
-## 2.5. Create research
-
-### Story
+#### Story
 
 As a User I need to create Research so that I can start getting the team together and working on the research idea
 
-Applicable roles: _User_
+#### Applicable roles: 
+_User_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-[DONE] The system requires Research name, research area and tags to be provided
+1. [DONE] The system requires Research name, research area and tags to be provided
+2. [DONE] The system requires short description of the Research
+3. [DONE] The system requires detailed Research description
+4. The system allows HTML links in Research descriptions (both)
+5. [DONE] After the Research is created the system adds it to the lst of researches in the selected research area
+6. [DONE] The user who has created the Research takes role of Research supervisor for this research
+7. [DONE] The system creates an empty forum for Research
+8. Research forum should support HTML tags and LaTeX notation
+9. [DONE] Only Research supervisor and Researches of this research can see the research forum
+10. [DONE] Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
 
-[DONE] The system requires short description of the Research
+### 2.6. Invite researches
 
-[DONE] The system requires detailed Research description
-
-The system allows HTML links in Research descriptions (both)
-
-[DONE] After the Research is created the system adds it to the lst of researches in the selected research area
-
-[DONE] The user who has created the Research takes role of Research supervisor for this research
-
-[DONE] The system creates an empty forum for Research
-
-Research forum should support HTML tags and LaTeX notation
-
-[DONE] Only Research supervisor and Researches of this research can see the research forum
-
-[DONE] Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
-
-
-## 2.6. Invite researches
-
-### Story
+#### Story
 
 As a Research supervisor I need to invite researchers to join my research so that I can create my research team
 
-Applicable roles: _Research supervisor_
+#### Applicable roles: 
+_Research supervisor_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-[DONE] The system requires email of the researcher to be invited
-
-The system requires name of the researches to be invited
-
-The system allows selecting research from active researches of the Research supervisor
-
-The system allows Research supervisor to add custom text to research invitation
-
-The system forms email as following:
+1. [DONE] The system requires email of the researcher to be invited
+2. The system requires name of the researches to be invited
+3. The system allows selecting research from active researches of the Research supervisor
+4. The system allows Research supervisor to add custom text to research invitation
+5. The system forms email as following:
 ```
   Sender: Szkocka research group
   Title: [Name of Research supervisor] invites you to join “[name of the research]” research
@@ -135,77 +119,75 @@ This email has been sent by Szkocka research group email robot
 Szkocka research group
 ```
 
-## 2.7. Change research status
+### 2.7. Change research status
 
-### Story
+#### Story
 
 As a Research supervisor I need to change the research status so that I can manage completed and on-hold researches
 
-Applicable roles: _Research supervisor_
+#### Applicable roles: 
+_Research supervisor_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-The system allows Research supervisor to change status of any of her researches to one of the following: Active, Closed, On-hold.
+1. The system allows Research supervisor to change status of any of her researches to one of the following: Active, Closed, On-hold.
+2. Researchers and Research supervisor should be able to participate in forums of researches of any status (either Active, or Closed or On-hold).
 
-Researchers and Research supervisor should be able to participate in forums of researches of any status (either Active, or Closed or On-hold).
 
+### 2.8. Manage research
 
-## 2.8. Manage research
-
-### Story
+#### Story
 
 As a Research supervisor I need to manage the research so that I can keep it up to date
 
-Applicable roles: _Research supervisor_
+#### Applicable roles: 
+_Research supervisor_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-The system allows Research supervisor to change name, short and long description of the Research
+1. The system allows Research supervisor to change name, short and long description of the Research
+2. The system allows Research supervisor to delete (“kick”) Researchers from the Research
 
-The system allows Research supervisor to delete (“kick”) Researchers from the Research
+### 2.9. Browse researches
 
-
-## 2.9. Browse researches
-
-### Story
+#### Story
 
 As a site visitor I need to browse researched to decide if I want to join the community
 
-Applicable roles: _All_
+#### Applicable roles: 
+_All_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-The system groups researches by research areas
+1. The system groups researches by research areas
+2. The system shows by default active researches only. The guest can switch showing all researches
+3. The system supports search of researches by keywords
+4. The system shows tagcloud of all researches
+5. [DONE] The system shows researches as a list of names and short descriptions
 
-The system shows by default active researches only. The guest can switch showing all researches
+### 2.10. Join the Research
 
-The system supports search of researches by keywords
-
-The system shows tagcloud of all researches
-
-[DONE] The system shows researches as a list of names and short descriptions
-
-
-## 2.10. Join the Research
-
-### Story
+#### Story
 
 As a User I need to join researches so that I can participate in research activities
 
-Applicable roles: _Users_
+#### Applicable roles: 
+_Users_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-The system allows a User to join any Research
+1. The system allows a User to join any Research
+2. The system sends Join research request to Research supervisor
+3. After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
 
-The system sends Join research request to Research supervisor
+### 2.11. Change my profile information
 
-After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
-
-## 2.11. Change my profile information
 #### Story
+
 As a user, I need to communicate my skills and background to the others so that they can understand better if they want to work with me
+
 #### Applicable roles
 User
+
 #### Acceptance criteria
 1. The system allows user to write information about herself in About field on a user profile. About field should support HTML tags.
