@@ -205,3 +205,11 @@ The system allows a User to join any Research
 The system sends Join research request to Research supervisor
 
 After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
+
+## 2.11. Change my profile information
+### Story
+As a user, I need to communicate my skills and background to the others so that they can understand better if they want to work with me
+### Applicable roles
+User
+### Acceptance criteria
+1. The system allows user to write information about herself in About field on a user profile. About field should support HTML tags.
