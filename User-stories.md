@@ -18,24 +18,20 @@ User of a platform who participates in research (researcher role of a user appli
 
 # 2. User Stories
 
-## 2.1. Register
+### 2.1. Register
 
-### Story
+#### Story
 As a User I need to register so that I can use the platform
 
 Applicable roles: _User_
 
-### Acceptance criteria
+#### Acceptance criteria
 
-[DONE] The system requires email to register
-
-[DONE] The system requires name of the user
-
-The system allows user to add description. The description should support HTML tags.
-
-The system sends confirmation email for registration
-
-[DONE] After the registration the User can use all functionality of the platform
+1. [DONE] The system requires email to register
+2. [DONE] The system requires name of the user
+3. The system allows user to add description. The description should support HTML tags.
+4. The system sends confirmation email for registration
+5. [DONE] After the registration the User can use all functionality of the platform
 
 ## 2.2. Log in Log out
 
