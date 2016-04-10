@@ -82,7 +82,7 @@ _User_
 5. [DONE] After the Research is created the system adds it to the lst of researches in the selected research area
 6. [DONE] The user who has created the Research takes role of Research supervisor for this research
 7. [DONE] The system creates an empty forum for Research
-8. Research forum should support HTML tags and LaTeX notation
+8. [DONE] Research forum should support HTML tags and LaTeX notation
 9. [DONE] Only Research supervisor and Researches of this research can see the research forum
 10. [DONE] Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
 
