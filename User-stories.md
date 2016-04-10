@@ -47,7 +47,7 @@ As an Administrator I need to edit About page so that I can keep the community i
 _Administrator_
 
 #### Acceptance criteria
-1. The system supports HTML tags in the About page
+1. [DONE]The system supports HTML tags in the About page
 
 ### 2.4. Add news
 
