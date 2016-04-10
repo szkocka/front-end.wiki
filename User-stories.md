@@ -30,7 +30,7 @@ _User_
 
 1. [DONE] The system requires email to register
 2. [DONE] The system requires name of the user
-3. The system allows user to add description. The description should support HTML tags.
+3. [DONE]The system allows user to add description. The description should support HTML tags.
 4. The system sends confirmation email for registration
 5. [DONE] After the registration the User can use all functionality of the platform
 
@@ -78,7 +78,7 @@ _User_
 1. [DONE] The system requires Research name, research area and tags to be provided
 2. [DONE] The system requires short description of the Research
 3. [DONE] The system requires detailed Research description
-4. The system allows HTML links in Research descriptions (both)
+4. [DONE]The system allows HTML links in Research descriptions (both)
 5. [DONE] After the Research is created the system adds it to the lst of researches in the selected research area
 6. [DONE] The user who has created the Research takes role of Research supervisor for this research
 7. [DONE] The system creates an empty forum for Research
@@ -130,8 +130,8 @@ _Research supervisor_
 
 #### Acceptance criteria
 
-1. The system allows Research supervisor to change status of any of her researches to one of the following: Active, Closed, On-hold.
-2. Researchers and Research supervisor should be able to participate in forums of researches of any status (either Active, or Closed or On-hold).
+1. [DONE]The system allows Research supervisor to change status of any of her researches to one of the following: Active, Closed, On-hold.
+2. [DONE]Researchers and Research supervisor should be able to participate in forums of researches of any status (either Active, or Closed or On-hold).
 
 
 ### 2.8. Manage research
@@ -145,7 +145,7 @@ _Research supervisor_
 
 #### Acceptance criteria
 
-1. The system allows Research supervisor to change name, short and long description of the Research
+1. [DONE]The system allows Research supervisor to change name, short and long description of the Research
 2. The system allows Research supervisor to delete (“kick”) Researchers from the Research
 
 ### 2.9. Browse researches
