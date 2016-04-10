@@ -190,4 +190,4 @@ As a user, I need to communicate my skills and background to the others so that 
 User
 
 #### Acceptance criteria
-1. The system allows user to write information about herself in About field on a user profile. About field should support HTML tags.
+1. [DONE]The system allows user to write information about herself in About field on a user profile. About field should support HTML tags.
