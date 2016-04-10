@@ -10,11 +10,11 @@
 
 **Research supervisor**
 
-User of the platform who has initiated a research (research supervisor role of a user applies to a particular research only)
+[DONE] User of the platform who has initiated a research (research supervisor role of a user applies to a particular research only)
 
 **Researcher**
 
-User of a platform who participates in research (researcher role of a user applies to a particular research only)
+[DONE] User of a platform who participates in research (researcher role of a user applies to a particular research only)
 
 # 2. User Stories
 
