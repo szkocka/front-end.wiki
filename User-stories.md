@@ -146,7 +146,7 @@ _Research supervisor_
 #### Acceptance criteria
 
 1. [DONE]The system allows Research supervisor to change name, short and long description of the Research
-2. The system allows Research supervisor to delete (“kick”) Researchers from the Research
+2. [DONE]The system allows Research supervisor to delete (“kick”) Researchers from the Research
 
 ### 2.9. Browse researches
 
