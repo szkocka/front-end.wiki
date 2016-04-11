@@ -176,7 +176,7 @@ _Users_
 
 #### Acceptance criteria
 
-1. The system allows a User to join any Research
+1. [DONE]The system allows a User to join any Research
 2. The system sends Join research request to Research supervisor
 3. After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
 
