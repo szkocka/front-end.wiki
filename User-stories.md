@@ -60,9 +60,9 @@ _Administrator_
 
 #### Acceptance criteria
 
-1. The system requires title and body for the news
-2. The system supports HTML tags in the news body
-3. The system shows news on the News page in chronological order
+1. [DONE]The system requires title and body for the news
+2. [DONE]The system supports HTML tags in the news body
+3. [DONE]The system shows news on the News page in chronological order
 
 ### 2.5. Create research
 
