@@ -99,9 +99,8 @@ _Research supervisor_
 
 1. [DONE] The system requires email of the researcher to be invited
 2. [DONE] The system requires name of the researches to be invited
-3. The system allows selecting research from active researches of the Research supervisor
-4. [DONE] The system allows Research supervisor to add custom text to research invitation
-5. [DONE] The system forms email as following:
+3. [DONE] The system allows Research supervisor to add custom text to research invitation
+4. [DONE] The system forms email as following:
 ```
   Sender: Szkocka research group
   Title: [Name of Research supervisor] invites you to join “[name of the research]” research
