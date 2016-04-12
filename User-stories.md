@@ -159,7 +159,7 @@ _All_
 
 #### Acceptance criteria
 
-1. The system groups researches by research areas
+1. The system allows selecting researches by tags
 2. The system shows by default active researches only. The guest can switch showing all researches
 3. The system supports search of researches by keywords
 4. The system shows tagcloud of all researches
