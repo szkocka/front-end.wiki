@@ -64,6 +64,24 @@ _Administrator_
 2. [DONE]The system supports HTML tags in the news body
 3. [DONE]The system shows news on the News page in chronological order
 
+### 2.4.1 Ban/delete users
+
+#### Story
+
+As an Administrator I need to ban and delete users to prevent fraud and manage user base
+
+#### Applicable roles: 
+_Administrator_
+
+#### Acceptance criteria
+
+1. Banned user cannot log in to the platform
+2. The system informs the user that she were banned and suggest contacting administrator by email for details
+3. The administrator should be able to decide if all researches, comments and profile of the banned user should be deleted or not (just two options: delete all or delete nothing).
+4. Banned user is not removed from the user database
+5. Deleted user should be removed from user database
+6. The administrator should be able to decide if all researches, comments and profile of the deleted user should be deleted or not (just two options: delete all or delete nothing).
+
 ### 2.5. Create research
 
 #### Story
