@@ -82,6 +82,28 @@ _Administrator_
 5. Deleted user should be removed from user database
 6. The administrator should be able to decide if all researches, comments and profile of the deleted user should be deleted or not (just two options: delete all or delete nothing).
 
+### 2.4.2 Administer research
+
+#### Story
+
+As an Administrator I need to administer researches to prevent fraud and spam
+
+#### Applicable roles: 
+_Administrator_
+
+#### Acceptance criteria
+
+1. The system allows administrators to change name, description and image of the research at any time
+2. The system shows administrators all forums and posts of all researches
+3. The system allows administrators to rename any forum
+4. The system allows administrators to edit any post
+5. The system allows administrators to delete any research
+6. The system allows administrators to delete any forum
+7. The system allows administrators to delete any post
+8. The system shows administrators all Researchers of the research and Research Supervisor
+9. The system allows administrators to add or remove any Researchers from research
+10. The system allows administrators to change Research Supervisor of the research
+
 ### 2.5. Create research
 
 #### Story
