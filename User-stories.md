@@ -101,7 +101,7 @@ _Administrator_
 6. The system allows administrators to delete any forum
 7. The system allows administrators to delete any post
 8. The system shows administrators all Researchers of the research and Research Supervisor
-9. The system allows administrators to add or remove any Researchers from research
+9. The system allows administrators to add or remove any Researcher from research
 10. The system allows administrators to change Research Supervisor of the research
 
 ### 2.5. Create research
