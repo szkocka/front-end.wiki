@@ -198,10 +198,10 @@ _All_
 
 #### Acceptance criteria
 
-1. The system allows selecting researches by tags
-2. The system shows by default active researches only. The guest can switch showing all researches
-3. The system supports search of researches by keywords
-4. The system shows tagcloud of all researches
+1. [DONE] The system allows selecting researches by tags
+2. [DONE] The system shows by default active researches only. The guest can switch showing all researches
+3. [DONE] The system supports search of researches by keywords
+4. [DONE] The system shows tagcloud of all researches
 5. [DONE] The system shows researches as a list of names and short descriptions
 
 ### 2.10. Join the Research
