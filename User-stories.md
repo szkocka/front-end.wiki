@@ -122,7 +122,10 @@ _User_
 5. [DONE] After the Research is created the system adds it to the lst of researches in the selected research area
 6. [DONE] The user who has created the Research takes role of Research supervisor for this research
 7. [DONE] The system creates an empty forum for Research
-7.1. The system sends email notifications to every Researcher who participates in research about every new posts in the research forums. The system does not notify the researchers about their own posts. The email format is the following:
+8. [DONE] Research forum should support HTML tags and LaTeX notation
+9. [DONE] Only Research supervisor and Researches of this research can see the research forum
+10. [DONE] Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
+11. The system sends email notifications to every Researcher who participates in research about every new posts in the research forums. The system does not notify the researchers about their own posts. The email format is the following:
 ```
   Sender: Szkocka research group
   Title: Szkocka: "[name of the research]" update: new post in "[thread name]"
@@ -138,9 +141,6 @@ Answer on Szkocka:
 This email has been sent by Szkocka research group email robot
 Szkocka research group
 ```
-8. [DONE] Research forum should support HTML tags and LaTeX notation
-9. [DONE] Only Research supervisor and Researches of this research can see the research forum
-10. [DONE] Administrators of the systems are administrators of all research forums. Research supervisors cannot administer forums
 
 ### 2.6. Invite researches
 
