@@ -122,6 +122,7 @@ _User_
 5. [DONE] After the Research is created the system adds it to the lst of researches in the selected research area
 6. [DONE] The user who has created the Research takes role of Research supervisor for this research
 7. [DONE] The system creates an empty forum for Research
+
 7.1. The system sends email notifications to every Researcher who participates in research about every new posts in the research forums. The system does not notify the researchers about their own posts. The email format is the following:
 ```
   Sender: Szkocka research group
