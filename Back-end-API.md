@@ -182,10 +182,16 @@ Responses:<br>
 `200: {}`
 <br>
 
-### Update User's profile (for current user or admin)
+### Update User's profile (requires "admin" role)
 Method: PUT <br>
 Params: {"cv": String, "name": String} <br>
 API_URL + users/{userId}
+<br>
+
+### Update My profile (for current user only)
+Method: PUT <br>
+Params: {"cv": String, "name": String} <br>
+API_URL + users
 <br>
 
 ### Get User's invitations to join other Researches.
