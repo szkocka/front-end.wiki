@@ -37,6 +37,32 @@ _User_
 ### 2.2. Log in Log out
 [DONE] Obvious thing
 
+### 2.2.1. Forget password
+
+#### Story
+As a User I need be able to renew passwork in case I forgot it.
+
+#### Applicable roles: 
+_User_
+
+#### Acceptance criteria
+
+1. The system requires email to renew the password:
+```
+Sender: Szkocka research group
+Title: Reset password instructions
+Body: 
+"Hello [email],
+Someone has requested a link to change your password. You can do this through the link below.
+[Link to password reset page with the text "Change your password"]
+
+If you didn’t request this, please ignore this email. Your password won’t change until you access the link above and create a new one."
+```
+2. The system sends password reset link to the email
+3. Password reset link expires in 24 hours after being sent
+4. Password reset page requires the user to set up and confirm new password
+5. After the password is changed, password reset page should not be accessible by the old url
+
 ### 2.3. Edit About page
 
 #### Story
