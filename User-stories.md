@@ -167,6 +167,7 @@ Answer on Szkocka:
 This email has been sent by Szkocka research group email robot
 Szkocka research group
 ```
+12. Researchers and research supervisors can edit and delete their comments. They should not be able to delete forum the threads.
 
 ### 2.6. Invite researches
 
