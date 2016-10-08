@@ -119,13 +119,13 @@ _Administrator_
 
 #### Acceptance criteria
 
-1. The system allows administrators to change name, description and image of the research at any time
+1. [DONE]The system allows administrators to change name, description and image of the research at any time
 2. The system shows administrators all forums and posts of all researches
-3. The system allows administrators to rename any forum
-4. The system allows administrators to edit any post
-5. The system allows administrators to delete any research
-6. The system allows administrators to delete any forum
-7. The system allows administrators to delete any post
+3. [DONE]The system allows administrators to rename any forum
+4. [DONE]The system allows administrators to edit any post
+5. [DONE]The system allows administrators to delete any research
+6. [DONE]The system allows administrators to delete any forum
+7. [DONE]The system allows administrators to delete any post
 8. The system shows administrators all Researchers of the research and Research Supervisor
 9. The system allows administrators to add or remove any Researcher from research
 10. The system allows administrators to change Research Supervisor of the research
