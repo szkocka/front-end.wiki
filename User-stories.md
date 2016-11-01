@@ -189,7 +189,7 @@ _Research supervisor_
   Title: [Name of Research supervisor] invites you to join “[name of the research]” research
   Body: “Dear [Name of researcher],
 
-Name of [Research supervisor] invites you to join “[name of the research]” research.
+[Name of Research supervisor] invites you to join “[name of the research]” research.
 
 [Custom text provided by Research supervisor]
 
@@ -260,6 +260,20 @@ _Users_
 
 1. [DONE]The system allows a User to join any Research
 2. [DONE] The system sends Join research request to Research supervisor
+2.1. The system forms email as following:
+```
+  Sender: Szkocka research group
+  Title: [Name of researcher] wants to join “[name of the research]” research
+  Body: “Dear [Name of research supervisor],
+
+[Name of researcher] wants to join “[name of the research]” research.
+
+Please approve or reject this request by following the link:
+[Link to join the research]
+
+This email has been sent by Szkocka research group email robot
+Szkocka research group
+```
 3. [DONE] After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
 4. [DONE] The research information indicates whether the user sent join request to it
 
