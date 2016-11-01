@@ -260,7 +260,7 @@ _Users_
 
 1. [DONE]The system allows a User to join any Research
 2. [DONE] The system sends Join research request to Research supervisor
-2.1. The system forms email as following:
+3. The system forms email as following:
 ```
   Sender: Szkocka research group
   Title: [Name of researcher] wants to join “[name of the research]” research
@@ -274,8 +274,8 @@ Please approve or reject this request by following the link:
 This email has been sent by Szkocka research group email robot
 Szkocka research group
 ```
-3. [DONE] After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
-4. [DONE] The research information indicates whether the user sent join request to it
+4. [DONE] After the Research supervisor approves the request the User takes role of Researcher in this research and can access research forum
+5. [DONE] The research information indicates whether the user sent join request to it
 
 ### 2.11. Change my profile information
 
